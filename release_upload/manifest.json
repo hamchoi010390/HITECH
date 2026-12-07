@@ -1,13 +1,13 @@
 {
-  "version": "1.0.1",
-  "released_at": "2026-12-07T18:25:28Z",
-  "notes": "Cap nhat v1.0.1: Tu dong tat tool & mo lai chay ban moi, toi uu Xoay IP",
+  "version": "1.0.8",
+  "released_at": "2026-12-07T18:36:01Z",
+  "notes": "Cập Nhật",
   "pkg_file": "cloudphone.htpkg",
-  "pkg_size": 204955,
-  "pkg_sha256": "c2c1bbb69898efaf88b5e6d065bb6751c2c9829850ece0d0753149a073ebcde1",
-  "js_sha256": "468fe2e35ffd4bcce0e7223a3fb0883a9f9e1f7c2810fa2fdcbe2e4957a79fb8",
-  "exe_version": "",
-  "exe_sha256": "",
-  "exe_url": "",
-  "sig": "9WNYw4V9UxM4xeqxt5OumO8DSqEk60OYW/q/cSpajESwKXeaFnn7uBF9ljbguVHWAUPWa8jzW4/zFclP+OKdyw=="
+  "pkg_size": 206064,
+  "pkg_sha256": "92998874a507dcdcc134b49fb3730427fbf87339228f9c25239003b752fb51ec",
+  "js_sha256": "a17c1e566a43ab8f6f2963f8b551de7f6f6e16c995acc27fd1d5949a494a1d38",
+  "exe_version": "1.0.8",
+  "exe_sha256": "09bf5871ef2cddfd1e61b155848162591b66c009f3d7b25ebbc2fbb11c2f1234",
+  "exe_url": "https://raw.githubusercontent.com/hamchoi010390/HITECH/main/release_upload/HI-TECH-Cloud.exe",
+  "sig": "pXVoYN+Ry7Y1fTB9Vjqsa6UDH/hpKIBnVUMv2ou1PJ4kn+IbMTOQQNiqcVroZNwYWTZM5cjSLvPH9OIlSV3i+Q=="
 }
