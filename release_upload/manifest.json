@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0",
+  "released_at": "2026-12-07T16:08:03Z",
+  "notes": "Phien ban khoi tao tich hop Cap Nhat Online ky so ECDSA P-256 + ma hoa AES-256-GCM",
+  "pkg_file": "cloudphone.htpkg",
+  "pkg_size": 203845,
+  "pkg_sha256": "21c6b98995381798a9ca204d8fe425437434ef8f4b723e68ce6606d162ca3694",
+  "js_sha256": "f5d14774f06690bb5b9344313ebd762001de813cfca80b8214fdcbb4eabb06ab",
+  "exe_version": "",
+  "exe_sha256": "",
+  "exe_url": "",
+  "sig": "MYiAE5fH9q8n5/xhEiJOmySQUhtWqeXUah/4nDW7OzeIQ+f4LBMQ7g7M8t2/QZ2+t9lI9VLUPpNN41wZPgIcBA=="
+}
