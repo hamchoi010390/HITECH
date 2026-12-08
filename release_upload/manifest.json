@@ -1,13 +1,13 @@
 {
-  "version": "1.0.8",
-  "released_at": "2026-12-07T18:36:01Z",
-  "notes": "Cập Nhật",
+  "version": "1.0.9",
+  "released_at": "2026-12-08T07:27:31Z",
+  "notes": "Cập Nhật Set DNS Cloudflare ",
   "pkg_file": "cloudphone.htpkg",
-  "pkg_size": 206064,
-  "pkg_sha256": "92998874a507dcdcc134b49fb3730427fbf87339228f9c25239003b752fb51ec",
-  "js_sha256": "a17c1e566a43ab8f6f2963f8b551de7f6f6e16c995acc27fd1d5949a494a1d38",
-  "exe_version": "1.0.8",
-  "exe_sha256": "09bf5871ef2cddfd1e61b155848162591b66c009f3d7b25ebbc2fbb11c2f1234",
+  "pkg_size": 210148,
+  "pkg_sha256": "c1fb3f3aaa3ef3484f43470f8cb3703b05c33242184225fe363b19343ebc931f",
+  "js_sha256": "39a3b12b36f88c2f9cbbf2f83280729ba881ba8fb3bdd77caeb9581bbcf842c0",
+  "exe_version": "1.0.9",
+  "exe_sha256": "069409b0fc46a727d1c40f367dd94760c716d5728b57c4ca36036a93b505a6fd",
   "exe_url": "https://raw.githubusercontent.com/hamchoi010390/HITECH/main/release_upload/HI-TECH-Cloud.exe",
-  "sig": "pXVoYN+Ry7Y1fTB9Vjqsa6UDH/hpKIBnVUMv2ou1PJ4kn+IbMTOQQNiqcVroZNwYWTZM5cjSLvPH9OIlSV3i+Q=="
+  "sig": "LJJsJglv4oxh5xoL8K+9w2ZZnH1boE+U/8zogwtQNYo6iOcEIfRZohI6geC8WFODFYl6UjLngn0LgsP/1ZXxEg=="
 }
