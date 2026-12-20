@@ -1,13 +1,13 @@
 {
-  "version": "1.1.8",
-  "released_at": "2026-12-17T16:42:26Z",
-  "notes": "Thêm Bypass Proxy ",
+  "version": "1.2.0",
+  "released_at": "2026-12-20T09:23:08Z",
+  "notes": "Fix Lỗi ADB , Tối ưu Auto Checkin , Tối ưu rút tự động ",
   "pkg_file": "cloudphone.htpkg",
-  "pkg_size": 253434,
-  "pkg_sha256": "4141d1cd1a682cde7ca941f7ce9804cb71070907366d458024f09762cabb7ba5",
-  "js_sha256": "2359ced5be305383142432577cf817ecdd4ee31430ab07b98ba4dac0290b9341",
-  "exe_version": "1.1.8",
-  "exe_sha256": "dfc01b303324e241a3d23744ec81fc61cbce052fc6f033c19eafe4168ae56868",
+  "pkg_size": 266846,
+  "pkg_sha256": "f6f107eff0c9bb491e6a01395b5ebf3433224f2e5e49dc9a239f6eb89cb1e1f4",
+  "js_sha256": "3f7c5655420fdeb4e85e2a753aa5d96867495cfaf51ef2b36827e492c67a0fff",
+  "exe_version": "1.2.0",
+  "exe_sha256": "2ef845d9c32c7093a6f14c5750d5b5a708b0ced46278ee5a086c5f2116affe6a",
   "exe_url": "https://raw.githubusercontent.com/hamchoi010390/HITECH/main/release_upload/HI-TECH-Cloud.exe",
-  "sig": "g2puXdkM4Xigzp5HHEX9+GKgEOdQ63pB0Rr9rF0CP+bqvfXNY4T9B8+/0BOb2cuFDs1PdKwuC/ELmHII+8pLwg=="
+  "sig": "sCtiU8HPEbrSAscht/C/X3Z6DxhjLZLyTjXvhYIO611HIhp30T3ZYPsB0tt9MlXlqPHmoZEmRL3zibY5MrIsYw=="
 }
