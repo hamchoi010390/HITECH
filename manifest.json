@@ -1,13 +1,13 @@
 {
-  "version": "1.1.5",
-  "released_at": "2026-12-16T02:50:50Z",
-  "notes": "Nhấn ⚙️ cạnh 🎁 Auto Check-in để chọn chế độ 👆 Đọc & Mở Thủ Công hoặc bật/cấu hình 🔄 Tự xoay IP khi có 1 máy FAQ & chờ IP online rồi tiếp tục (ô link xoay IP đồng bộ sẵn với ô Xoay IP ở thanh trái).Khi đã lưu cấu hình xong, bấm trực tiếp 🎁 Auto Check-in hoặc nút nhanh ⚡ Auto CI bên góc phải sẽ tự chạy theo bộ lọc và chế độ xoay IP FAQ bạn vừa chọn.",
+  "version": "1.2.6",
+  "released_at": "2026-12-28T04:27:57Z",
+  "notes": "Cai thien hieu nang va sua loi.",
   "pkg_file": "cloudphone.htpkg",
-  "pkg_size": 237761,
-  "pkg_sha256": "61c497e9a0a6936bb72b6946d25bced64237c42a2308fd8de8f8ef87e1ad6af6",
-  "js_sha256": "aa7f85143570bd0b650d9eee9ff7a9299af07e59ea19439ed0aad9e2207ccd9c",
-  "exe_version": "1.1.5",
-  "exe_sha256": "521d73a1f4f9fc92b92bce3f491af87896968688a879e0a93e89221fc2114e67",
+  "pkg_size": 336927,
+  "pkg_sha256": "d46fe737be5ccb1c6331f29e4969b5f26b6842d064b5224819e7ba80fb35ec3f",
+  "js_sha256": "3121c0f777cecd441ca0157094ae89488c6f57f92a0fec441af8d6f37f53c40b",
+  "exe_version": "1.2.6",
+  "exe_sha256": "9be94460256d2fcca96fbedf903e81fdc5a170df77ffcd5c7015aa05f975ece5",
   "exe_url": "https://raw.githubusercontent.com/hamchoi010390/HITECH/main/release_upload/HI-TECH-Cloud.exe",
-  "sig": "WSM+JeDhNL6SlT3Jn9G3jv2ieXYyAnI+yLKxpbCeWmReOV1pwqaLck3/fb0bop6w5RwDect5IJ7zeK6kUT57Zw=="
+  "sig": "01jno73O2F/lphRMhczxJrkC1TVTyDVR8bgrk6RuXzKa9OrLjHTpVmrTt00FfMNr9gr4saEh/OaJbq8UPfAdBw=="
 }
