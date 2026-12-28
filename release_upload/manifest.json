@@ -1,13 +1,13 @@
 {
-  "version": "1.2.6",
-  "released_at": "2026-12-28T04:31:57Z",
-  "notes": "Cai thien hieu nang va sua loi.",
+  "version": "1.2.8",
+  "released_at": "2026-12-28T13:45:36Z",
+  "notes": "tối ưu reg acc",
   "pkg_file": "cloudphone.htpkg",
-  "pkg_size": 336927,
-  "pkg_sha256": "6b415000dc9f9ceb9bc33e832942307cff1c3f2ce33f6e396b119dadcc041ddb",
-  "js_sha256": "3121c0f777cecd441ca0157094ae89488c6f57f92a0fec441af8d6f37f53c40b",
-  "exe_version": "1.2.6",
-  "exe_sha256": "9be94460256d2fcca96fbedf903e81fdc5a170df77ffcd5c7015aa05f975ece5",
+  "pkg_size": 338486,
+  "pkg_sha256": "66fc534e4478cd0c1fd720d25eb25ac14e86f68fca68d46a86e4d564c22ceba8",
+  "js_sha256": "04d8d3712480b8077945dad68199a7f5b8c61d40186c347bca960efcdfa9d305",
+  "exe_version": "1.2.8",
+  "exe_sha256": "2e6c4881c8efead0bc99d5787b6cd1a52dbac6c87f88ddccc9ed6c0235746cd4",
   "exe_url": "https://raw.githubusercontent.com/hamchoi010390/HITECH/main/release_upload/HI-TECH-Cloud.exe",
-  "sig": "jUDCYqpe7Ltgsq3pXkQXxt1OJUSAyOooUe1BQ8ZLHQlsarjoJ9DV7hDeL4XDoYpw9kARSZNXesWRz2mb3Nx9aw=="
+  "sig": "lshMIx7BWU3G+35fx6ZkVYHrU8theEYDQ2bTesRSAnQzT3g1OqcjlELtYdqj2nuMOa5icRvYDJJAr0x7cjO1yQ=="
 }
