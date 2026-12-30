@@ -1,13 +1,13 @@
 {
-  "version": "1.2.9",
-  "released_at": "2026-12-28T17:11:30Z",
-  "notes": "tôi ưu logic reg acc",
+  "version": "1.3.1",
+  "released_at": "2026-12-30T09:06:12Z",
+  "notes": "Thêm reg tiktok lite",
   "pkg_file": "cloudphone.htpkg",
-  "pkg_size": 341362,
-  "pkg_sha256": "799e70fd73cccb41ffe51669de20a9aadd1fe35d9af8577fe7612eec809aa8e7",
-  "js_sha256": "09c65efeef86453e579b053ed9969c878f8eadcbb6ef8623b8222ffad304cb70",
-  "exe_version": "1.2.9",
-  "exe_sha256": "9fa9cefc28d8d4c5aad9a33b45bb17fb93270fc55d7ad50daa39de78773b2511",
+  "pkg_size": 345267,
+  "pkg_sha256": "7919df2462fcac70b7f916d5cb8c96795f564efc11ea951a4c1caaa10b78d8d4",
+  "js_sha256": "39b46f1934898869966ea91a8add2eb06a302594bd751e9af3489db77aa8e03e",
+  "exe_version": "1.3.1",
+  "exe_sha256": "ed63357914b4d3f54624ee4154538b6d6a96f78a399bbe2ee0e2bfe49e2c581b",
   "exe_url": "https://raw.githubusercontent.com/hamchoi010390/HITECH/main/release_upload/HI-TECH-Cloud.exe",
-  "sig": "l2ekHsyfCvSYu0yOhwn3/lnB1J1SAFBzAWJ8p57V2FAT/+ZjakcPhsEwq2mkSOgxcziXihzsYFOabF9mjCpijw=="
+  "sig": "GJsMw4l4fxiLOrg4DAzMrUymJ0xebh/rc9nd5DKL3R5+nWRlro+THog+aZMe6PQfGFnb0KhxlhdOQRjPTv+DSA=="
 }
